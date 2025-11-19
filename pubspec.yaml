@@ -1,0 +1,52 @@
+name: app
+description: "Auto photo uploader app"
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+  formz: ^0.6.1
+  
+  # Dependency Injection
+  get_it: ^7.7.0
+  
+  # Networking
+  dio: ^5.4.1
+  
+  # Permissions
+  permission_handler: ^11.3.1
+  
+  # Background Tasks (removed workmanager due to compatibility issues)
+  # Will implement with foreground service instead
+  
+  # Local Database
+  sqflite: ^2.3.2
+  path: ^1.9.0
+  
+  # Media
+  image_picker: ^1.1.2
+  photo_manager: ^3.5.0
+  path_provider: ^2.1.2
+  
+  # Utils
+  shared_preferences: ^2.2.3
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.9
+  json_serializable: ^6.8.0
+  json_annotation: ^4.9.0
+
+flutter:
+  uses-material-design: true
